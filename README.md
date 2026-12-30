@@ -6,7 +6,7 @@
 
 | 文件 | 来源 | 说明 |
 | --- | --- | --- |
-| `mibei-v2raytxt` | 「v2ray/小火箭/winxray 等订阅链接」的 `.txt` | 原文件是整段 base64，已解码为明文节点列表（每行一个） |
+| `mibei-v2ray.txt` | 「v2ray/小火箭/winxray 等订阅链接」的 `.txt` | 原文件是整段 base64，已解码为明文节点列表（每行一个） |
 | `mibei-clash.yaml` | 「Clash Meta 订阅链接」的 `.yaml` | 原样保存，可直接给 Clash / Clash Meta 用 |
 
 ## 运行逻辑
@@ -14,7 +14,7 @@
 1. 抓首页，解析所有标题形如「2026年12月04日免费精选节点xxx条…」的文章，按日期取最新一篇。
 2. 打开文章，截取「二、免费节点数据」到「三、」之间的片段。
 3. 在片段里取第一个 `.txt` 和第一个 `.yaml` 链接（定位失败时退回全文搜索）。
-4. 下载 txt → 识别并解码 base64 → 写成 `mibei-v2raytxt`；下载 yaml → 写成 `mibei-clash.yaml`。
+4. 下载 txt → 识别并解码 base64 → 写成 `mibei-v2ray.txt`；下载 yaml → 写成 `mibei-clash.yaml`。
 
 只依赖 Python 标准库，不需要 `pip install`。
 
