@@ -218,7 +218,7 @@ def main():
     changed2 = write_file(OUT_CLASH, yaml_text)
     log(f"  大小 {len(yaml_text)} 字节")
 
-    log(f"完成：mibei-v2raytxt {'已更新' if changed1 else '无变化'}；"
+    log(f"完成：mibei-v2ray.txt {'已更新' if changed1 else '无变化'}；"
         f"mibei-clash.yaml {'已更新' if changed2 else '无变化'}")
     log(f"输出目录：{OUT_DIR}")
     return 0
