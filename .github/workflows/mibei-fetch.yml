@@ -34,7 +34,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A mibei-v2raytxt mibei-clash.yaml
+          git add -A mibei-v2ray.txt mibei-clash.yaml
           if git diff --cached --quiet; then
             echo "内容无变化，跳过提交"
           else
@@ -48,7 +48,7 @@ jobs:
         with:
           name: mibei-sub
           path: |
-            mibei-v2raytxt
+            mibei-v2ray.txt
             mibei-clash.yaml
           if-no-files-found: warn
           retention-days: 7
