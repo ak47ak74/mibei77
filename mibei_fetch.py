@@ -7,7 +7,7 @@
   1. 打开首页，找出标题带日期的最新一篇《xxxx年xx月xx日免费精选节点...》文章
   2. 打开文章，定位「二、免费节点数据」段落
   3. 取该段里的 .txt(v2ray/小火箭/winxray 订阅) 与 .yaml(Clash Meta 订阅) 链接
-  4. txt 内容为 base64，解码后存 mibei-v2raytxt；yaml 原样存 mibei-clash.yaml
+  4. txt 内容为 base64，解码后存 mibei-v2ray.txt；yaml 原样存 mibei-clash.yaml
 
 只依赖 Python 标准库，GitHub Actions 里无需 pip 安装。
 """
@@ -28,7 +28,7 @@ from pathlib import Path
 HOME_URL = "https://www.mibei77.com/"
 BASE_URL = "https://www.mibei77.com"
 OUT_DIR = Path(__file__).resolve().parent
-OUT_V2RAY = OUT_DIR / "mibei-v2raytxt"
+OUT_V2RAY = OUT_DIR / "mibei-v2ray.txt"
 OUT_CLASH = OUT_DIR / "mibei-clash.yaml"
 
 HEADERS = {
